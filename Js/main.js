@@ -77,7 +77,7 @@ function del(index) {
 
 var siteRegex = {
   siteNameRegex: /^[A-Z][a-z_\sA-Z]{2,}$/,
-  siteUrlRegex: /^(https?:\/\/)?(www\.)?[a-zA-Z0-9\-]+\.[a-z]{2,}(\/\S*)?$/,
+  siteUrlRegex: /^https?:\/\/([a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}(\/\S*)?$/,
 };
 
 function siteInputsValid(regex, siteInputs) {
