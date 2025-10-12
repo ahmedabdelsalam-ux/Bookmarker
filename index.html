@@ -26,7 +26,9 @@
     />
 
     <link rel="stylesheet" href="./Css/all.min.css" />
-    <link rel="stylesheet" href="./Css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="./Css/bootstrap.min.css" />    
+    <link rel="stylesheet" href="./Css/media.css">
     <link rel="stylesheet" href="./Css/stayl.css" />
   </head>
   <body>
@@ -47,10 +49,11 @@
 
           <div class="sit-name w-100">
             <div class="mb-4">
-              <label for="exampleFormControlInput1" class="form-label"
+              <label for="siteName" class="form-label"
                 ><i class="fa-solid fa-book-bookmark"></i> Site Name</label
               >
               <input
+                oninput="siteInputsValid(siteRegex.siteNameRegex , this)"
                 type="text"
                 class="form-control"
                 id="siteName"
@@ -60,10 +63,11 @@
           </div>
           <div class="site-url w-100">
             <div class="mb-3">
-              <label for="exampleFormControlInput1" class="form-label"
+              <label for="siteUrl" class="form-label"
                 ><i class="fa-solid fa-link"></i> Site URL</label
               >
               <input
+                oninput="siteInputsValid(siteRegex.siteUrlRegex , this) "
                 type="text"
                 class="form-control"
                 id="siteUrl"
@@ -84,9 +88,7 @@
               <th scope="col">Delete</th>
             </tr>
           </thead>
-          <tbody id="tableContent">
-           
-          </tbody>
+          <tbody id="tableContent"></tbody>
         </table>
       </div>
     </main>
@@ -95,6 +97,7 @@
 
 
     <script src="./Js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <script src="./Js/main.js"></script>
 
   </body>

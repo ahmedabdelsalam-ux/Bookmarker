@@ -61,7 +61,7 @@ main .book-mark button{
   background-color: #d1512d;
   border: 0;
   color: #fff;
-  width: 150px;
+  width: 9.375rem;
 }
 main .book-mark button:hover{
   background-color: #a03315;
